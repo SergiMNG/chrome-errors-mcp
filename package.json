@@ -1,0 +1,27 @@
+{
+	"name": "chrome-errors-mcp",
+	"version": "1.0.0",
+	"description": "MCP Server that reads Chrome console and fixes code errors",
+	"type": "module",
+	"main": "dist/index.js",
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch",
+		"inspector": "mcp-inspector node dist/index.js"
+	},
+	"devDependencies": {
+		"@modelcontextprotocol/inspector": "0.20.0",
+		"@types/node": "25.2.3",
+		"@types/ws": "8.18.1",
+		"typescript": "5.9.3"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "1.26.0",
+		"ws": "8.19.0",
+		"zod": "4.3.6"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	},
+	"private": true
+}
